@@ -6,7 +6,7 @@ them.
 
 | Skill | Does |
 | --- | --- |
-| [`commentdiet`](skills/commentdiet/SKILL.md) | Code review focused on comments: clearer names and code instead of explanatory comments, trimmed comments, no noise or stale ones |
+| [`commentdiet`](skills/commentdiet/SKILL.md) | Code review focused on comments: finds comments that excuse bad code, clearer names and code instead of explanatory comments, trimmed comments, no noise or stale ones |
 | [`docdiet`](skills/docdiet/SKILL.md) | Bounded documentation review and update that keeps canonical docs accurate and compact |
 
 ## Install
@@ -32,7 +32,8 @@ For Codex, link into `~/.codex/skills` the same way.
 | `/commentdiet pr <number>` | A pull request |
 | `/commentdiet repo` or `/commentdiet <path>` | Every source file in the repo or a folder |
 
-It reports and changes nothing; append `fix` to apply the findings. In Codex,
+It reports and changes nothing; append `fix` to apply the comment and
+naming findings. Code behind an excuse is reported for you to decide. In Codex,
 invoke it as `$commentdiet`.
 
 ## License

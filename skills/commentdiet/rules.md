@@ -20,7 +20,9 @@ where to look. Trace the code the comment talks about; the code decides.
   signature promises.
 - A suppression (`eslint-disable`, `@ts-ignore`, `@ts-expect-error`,
   `# noqa`, `# type: ignore`) of a rule that protects correctness or safety
-  is an excuse. Look up the rule.
+  is an excuse. Look up the rule. One that suppresses nothing goes to
+  section 4.
+- A TODO on code that is correct and complete today is a `flag`.
 - "Temporary" code that nothing uses is dead code. The fix is to delete it.
 - A workaround is an excuse when the cause is in our own code. One forced by a
   dependency, platform, vendor or protocol goes to section 6.

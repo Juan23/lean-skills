@@ -6,7 +6,7 @@ them.
 
 | Skill | Does |
 | --- | --- |
-| [`commentdiet`](skills/commentdiet/SKILL.md) | Code review focused on comments: finds comments that excuse bad code, clearer names and code instead of explanatory comments, trimmed comments, no noise or stale ones |
+| [`commentdiet`](skills/commentdiet/SKILL.md) | Code review focused on comments: finds comments that excuse bad code; proposes clearer names and code in place of explanatory comments; trims the rest and deletes noise and stale ones |
 | [`docdiet`](skills/docdiet/SKILL.md) | Bounded documentation review and update that keeps canonical docs accurate and compact |
 
 ## Install

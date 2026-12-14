@@ -64,9 +64,9 @@ carries:
 - The absolute path of [`rules.md`](rules.md), to read in full.
 - The batch's files and the step 1 commands to read their diff or contents.
 - The brief: "Apply every rule in rules.md to every in-scope comment in these
-  files. Return each finding as a header line `file:line | action | -N lines |
-  reason`, where line is the first comment the finding cites, action is one
-  from the Actions list in rules.md and N is the comment lines it removes,
+  files. Return each finding as a header line
+  `file:line | action | -N lines | reason`, where line is the first comment
+  the finding cites, action is one from the Actions list in rules.md and N is the comment lines it removes,
   followed by the replacement code or comment text in a fenced block (no block
   for `delete` and `flag`; N is 0 for `flag` and `excuse`; an `excuse` carries
   the four fields from rules.md in place of the block). Return nothing for
